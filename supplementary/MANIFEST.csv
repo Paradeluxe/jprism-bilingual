@@ -1,5 +1,5 @@
 path,kind,rows,bytes,sha256,source,description
-README.md,doc,,4063,158435986c2810345adf5ea72d29b26bbb282e558fd110d1406c4d21dec0ef20,,"Codebook: where to look, column definitions, reproduction filters."
+README.md,doc,,5429,7c7dc11bb62e5684018f55cacea0ce3770b1cbbcad6b096426fcd3da72867dbb,,"Codebook: where to look, column definitions, reproduction filters."
 figures/FIGURES.md,doc,,9105,487b4b3755a2c0ff2630ac5bb0caed43eda18886df377d9ef72708aa2062cb64,,Gallery of Appendix Figures A1-A63 with captions.
 figures/figure-a01.png,figure,,271505,b8d8655407e45456159f0c1d0a16ec5c2f1cdd98c32cac34dfb377f98bf01135,manuscript appendix figure,Appendix Figure A1.
 figures/figure-a02.png,figure,,266672,dfd5426d90c198da63add42dbffe1dc29e3ef88fb5fa1dd90274ea1cc8cbb2f4,manuscript appendix figure,Appendix Figure A2.
@@ -64,8 +64,9 @@ figures/figure-a60.png,figure,,85402,d8d0b5aab89328d4f42502f05ec8e423ae40464a2bb
 figures/figure-a61.png,figure,,98454,93d900e8c95b07d1672068cc11ec4e279cc7c3a4ea16d421d64da6590b116912,manuscript appendix figure,Appendix Figure A61.
 figures/figure-a62.png,figure,,98135,309359a24d9cbf5bffb4360df17c0d452490050be168b7a45e887d57650244c9,manuscript appendix figure,Appendix Figure A62.
 figures/figure-a63.png,figure,,82569,904ca2c6c5a06f58cf5a274d9b7f5cb69f804db90a432c56b8ad36b27ae5a974,manuscript appendix figure,Appendix Figure A63.
-tables/cell-means.csv,table,3033,266769,38eb87b1b93461ac5f3435117954a2714015e0ec4d6198a80bbfe19fc58c4b87,experiment/stats_mixed/results/barr_cell_means.csv (2026-11-25 08:42),"Cell means, arcsine scale and percentage points."
-tables/contrast-tables.csv,table,12996,2015786,e95c106615ee187fafd816662a32c1eadb004bd96585078a6d296a9964926926,experiment/stats_mixed/results/barr_contrasts.csv (2026-11-25 08:42),Per-model contrast estimates for every outcome.
-tables/omnibus-terms.csv,table,819,80219,29469e744033bfe117f3812ce455577b50a4074da78cb3d4ea51cc0927ef418d,experiment/stats_mixed/results/barr_terms.csv (2026-11-25 08:33),"Type III omnibus tests per model, outcome and term."
-tables/post-training-by-lens.csv,table,27,4569,bc0ba95c77ef437a941b627cd53c034c1646052f98dda2adeeb1e2d5392e5745,experiment/stats_modelpref/results/diff_by_lens.csv (2026-11-25 09:23),The same difference under each fitted lens.
-tables/post-training-lens-balanced.csv,table,9,1525,0d638537c34d151213260093afd8d0d6cfac2e5338e0cbb13086859ac50fed0e,experiment/stats_modelpref/results/diff_modellevel.csv (2026-11-25 09:23),Lens-balanced Arete-27B minus Qwen3.8-27B posterior differences.
+tables/cell-means.csv,table,2457,209498,369e47c2afd746a2d4f64e4d9ef47c06713ad4c628e8c1d5b5a0d533d970d30b,experiment/stats_mixed/results/barr_cell_means.csv; regenerated 2026-12-05,"Cell means, arcsine scale and percentage points; single-event outcomes removed (descriptive only)."
+tables/contrast-tables.csv,table,10647,1631817,351b7ace87d681778138289e6c78d89f9a18b4f6fea8f0194a4ed7e3c1f644c0,experiment/stats_mixed/results/barr_contrasts.csv; regenerated 2026-12-05,Per-model contrast estimates; single-event outcomes removed and m4 excluded from inference.
+tables/omnibus-terms.csv,table,637,60620,0fcda160e6c8c4949154489f13a2a1f67d2a27f3c0e79306217ef6032688d8de,experiment/stats_mixed/results/barr_terms.csv; regenerated 2026-12-05,"Type III omnibus tests per model, outcome and term; single-event outcomes removed and m4 excluded."
+tables/post-training-by-lens.csv,table,27,4538,b76d9c94c60828b7b0b954c9e8901d302aa52c6a38a7953006d5ba4a9889feae,experiment/stats_modelpref/f32_20261204/results/diff_by_lens.csv; regenerated 2026-12-05,The same float32 post-training difference under each fitted lens.
+tables/post-training-lens-balanced.csv,table,9,1502,384e498f084adbddac43690c0b80f5138239a4f41f6187ee8521d28bcc1ebe19,experiment/stats_modelpref/f32_20261204/results/diff_modellevel.csv; regenerated 2026-12-05,Lens-balanced Arete-27B minus Qwen3.8-27B float32 posterior differences.
+tables/recovery.csv,table,117,6248,b2af51db0d1af469458d3f2c2d17b162cd88a994e7b6d219f1a662ea77372483,experiment/RESULT/PROBE300/*_raw.json; regenerated 2026-12-05,"Answer recovery (Hit@1/5/10/100) per model, lens and prompt language."
