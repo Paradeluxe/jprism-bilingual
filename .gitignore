@@ -12,9 +12,13 @@ fit_ckpt/
 
 # Local trees moved in from jspace-qwen-exp and the paper project.
 # Present on this machine; not part of the git history.
+# The released subset of this tree lives in reproducibility/.
 /experiment/
 /manuscript/
 tmp_*
+
+# Locally built submission packages.
+/submission_package/
 
 # Local DSH runtime state and created plugins.
 /.dsh/

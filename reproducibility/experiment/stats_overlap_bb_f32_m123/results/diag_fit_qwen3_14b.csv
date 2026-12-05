@@ -1,0 +1,2 @@
+tag,model,elapsed_sec,n_chains,iter,warmup,divergences,divergent_warmup,divergent_sampling,frac_divergent,max_rhat,n_rhat_gt_1.01,min_ess_bulk,min_ess_tail,n_ess_bulk_lt_400,n_ess_tail_lt_400,tdmean_warmup,tdmax_warmup,tdmean_sampling,tdmax_sampling,max_treedepth,n_td_max_sampling,min_ebfmi,max_ebfmi,error
+qwen3-14b,bb_phi_measure,615.2,4,2000,1000,36,36,0,0.0045,1.0072,0,884,1622,0,0,5.48,10,5,5,10,0,0.593,0.664,

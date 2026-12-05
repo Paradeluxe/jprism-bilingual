@@ -108,6 +108,10 @@ The currency probe (P2) did not yield 100 probes and was not included, leaving 3
 
 Each of the thirteen models was analyzed separately. The composition model treated the four ILR coordinates as a multivariate response, with prompt language, lens language and probe family and all interactions as fixed factors, independent probe intercepts for each coordinate, and residual covariance across coordinates. Pool blackout used an arcsine LMM with Type III Satterthwaite tests and Bonferroni-corrected simple effects, confirmed by a Bayesian binomial model on the dark-layer counts. The overlap inference model stacked m1–m3 into one beta-binomial model with overlap type, prompt language and probe family and all interactions, a probe intercept, and one overdispersion parameter per measure. m4 (ordered identical-string overlap) and the single-blackout/single-survivor event compositions are descriptive only. All models were fitted in R 4.4.1, with brms 2.23.0 and rstan 2.32.7 for the Bayesian models and lme4 2.0-1, lmerTest 3.2-1 and emmeans 1.10-1 for the arcsine LMM. Analyses were called from Python through rpy2.
 
+## Data and code
+
+The processed analysis tables, the analysis scripts and the CSV result summaries behind every reported model are in [`reproducibility/`](reproducibility/README.md). Column definitions are in [`reproducibility/DATA_DICTIONARY.md`](reproducibility/DATA_DICTIONARY.md) and the run order is in [`reproducibility/REPRODUCE.md`](reproducibility/REPRODUCE.md). Corpus building, lens fitting and measurement code is in [`src/`](src), the six tidy supplementary tables are in [`supplementary/tables/`](supplementary/tables), and the plotting code for Figures 1–4 is in [`tools/fig-test/`](tools/fig-test). The 39 Jacobian lens tensors are released separately at <https://huggingface.co/datasets/Paradeluxe/jprism-bilingual> under the Apache License 2.0.
+
 ## References
 
 Gurnee, W., et al. (2026). *Verbalizable Representations Form a Global Workspace in Language Models.* Jacobian-lens library: <https://github.com/anthropics/jacobian-lens>, Apache-2.0.
@@ -122,7 +126,7 @@ Wikimedia Foundation. Russian Wikipedia dump `wikimedia/wikipedia`, config `2023
 
 If you use this code, please cite it as below:
 
-Liu, Z., Nelyubina, M., Myachykov, A., and Zhang, H. (2026). *jprism-bilingual: English-, Chinese- and Russian-fitted Jacobian lenses across thirteen checkpoints.* Software. <https://github.com/Paradeluxe/jprism-bilingual>
+Liu, Z., Nelyubina, M., Myachykov, A., Cambria, E., and Zhang, H. (2026). *jprism-bilingual: English-, Chinese- and Russian-fitted Jacobian lenses across thirteen checkpoints.* Software. <https://github.com/Paradeluxe/jprism-bilingual>
 
 The machine-readable record is in [`CITATION.cff`](CITATION.cff).
 

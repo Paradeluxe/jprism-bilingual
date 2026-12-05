@@ -1,0 +1,40 @@
+{
+  "source": "E:\\hermes_playground\\jspace-repo\\experiment\\stats_mixed\\data\\long.parquet",
+  "source_rows": 723600,
+  "analysis_rows": 688500,
+  "dropped_layers": [
+    0
+  ],
+  "layer_rule": "layer 0 excluded, matching stats_mixed item-level analysis",
+  "n_tags": 13,
+  "n_items": 300,
+  "n_cells_per_tag": 2700,
+  "n_layer_rows": 688500,
+  "bands": [
+    "band_en",
+    "band_zh",
+    "band_ru",
+    "band_other",
+    "band_non"
+  ],
+  "delta_counts": 0.5,
+  "total": 100.0,
+  "zero_replacement": "multiplicative: zeros -> delta=0.5 counts; non-zeros scaled by (100 - K*delta)/100; row closed to 100",
+  "ilr": "pivot/orthonormal ILR, sequential binary partition [en|zh,ru,other,non][zh|ru,other,non][ru|other,non][other|non]",
+  "ilr_interpretation": {
+    "z1": "en vs geometric mean of later parts",
+    "z2": "zh vs geometric mean of later parts",
+    "z3": "ru vs geometric mean of later parts",
+    "z4": "other vs geometric mean of later parts"
+  },
+  "averaging": "arithmetic (Aitchison) mean of ILR coordinates over measured layers",
+  "rows_with_zero": 512501,
+  "zero_counts_by_band": {
+    "band_en": 81101,
+    "band_zh": 147616,
+    "band_ru": 347659,
+    "band_other": 327015,
+    "band_non": 92976
+  },
+  "package": "numpy only (compositions/zCompositions not required)"
+}

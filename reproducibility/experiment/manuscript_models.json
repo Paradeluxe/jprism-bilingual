@@ -1,0 +1,115 @@
+{
+ "families": [
+  "Gemma-4",
+  "Qwen3",
+  "Qwen3.5",
+  "Qwen3.6",
+  "Qwen3.8"
+ ],
+ "models": [
+  {
+   "tag": "gemma4-e2b",
+   "label": "Gemma-4-E2B",
+   "family": "Gemma-4",
+   "layers": 35,
+   "d_model": 1536,
+   "params": 2
+  },
+  {
+   "tag": "gemma4-e4b",
+   "label": "Gemma-4-E4B",
+   "family": "Gemma-4",
+   "layers": 42,
+   "d_model": 2560,
+   "params": 4
+  },
+  {
+   "tag": "gemma4-12b",
+   "label": "Gemma-4-12B",
+   "family": "Gemma-4",
+   "layers": 48,
+   "d_model": 3840,
+   "params": 12
+  },
+  {
+   "tag": "qwen3-0.6b",
+   "label": "Qwen3-0.6B",
+   "family": "Qwen3",
+   "layers": 28,
+   "d_model": 1024,
+   "params": 0.6
+  },
+  {
+   "tag": "qwen3-4b",
+   "label": "Qwen3-4B",
+   "family": "Qwen3",
+   "layers": 36,
+   "d_model": 2560,
+   "params": 4
+  },
+  {
+   "tag": "qwen3-8b",
+   "label": "Qwen3-8B",
+   "family": "Qwen3",
+   "layers": 36,
+   "d_model": 4096,
+   "params": 8
+  },
+  {
+   "tag": "qwen3-14b",
+   "label": "Qwen3-14B",
+   "family": "Qwen3",
+   "layers": 40,
+   "d_model": 5120,
+   "params": 14
+  },
+  {
+   "tag": "qwen3.5-0.8b",
+   "label": "Qwen3.5-0.8B",
+   "family": "Qwen3.5",
+   "layers": 24,
+   "d_model": 1024,
+   "params": 0.8
+  },
+  {
+   "tag": "qwen3.5-2b",
+   "label": "Qwen3.5-2B",
+   "family": "Qwen3.5",
+   "layers": 24,
+   "d_model": 2048,
+   "params": 2
+  },
+  {
+   "tag": "qwen3.5-9b",
+   "label": "Qwen3.5-9B",
+   "family": "Qwen3.5",
+   "layers": 32,
+   "d_model": 4096,
+   "params": 9
+  },
+  {
+   "tag": "qwen3.6-27b",
+   "label": "Qwen3.6-27B",
+   "family": "Qwen3.6",
+   "layers": 64,
+   "d_model": 5120,
+   "params": 27
+  },
+  {
+   "tag": "qwen3.8-27b",
+   "label": "Qwen3.8-27B",
+   "family": "Qwen3.8",
+   "layers": 64,
+   "d_model": 5120,
+   "params": 27
+  },
+  {
+   "tag": "arete-27b",
+   "label": "Arete-27B",
+   "family": "Qwen3.8",
+   "layers": 64,
+   "d_model": 5120,
+   "params": 27
+  }
+ ]
+}

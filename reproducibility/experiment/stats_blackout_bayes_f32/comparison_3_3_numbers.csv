@@ -1,0 +1,8 @@
+"claim","text","direction","manuscript_pp","manuscript_n_of_13","set","n_tags","mean_med_pp","median_med_pp","mean_lwr_pp","mean_upr_pp","n_expected_sign","n_pd_ge_975","delta_vs_pre_f32"
+"lens_zh_en","Chinese lens lower than English lens","lower",19.9,NA,"pre_f32",13,-19.9336197796476,-22.6816698776729,-20.7149695268588,-19.1580935621701,13,13,NA
+"lens_zh_ru","Chinese lens lower than Russian lens","lower",14.8,NA,"pre_f32",13,-14.7907542354309,-17.6166190741284,-15.5323375827985,-14.0555385645633,12,13,NA
+"lens_en_ru","English lens higher than Russian lens","higher",5.1,11,"pre_f32",13,5.14669976026215,5.465096055095,4.28452100697969,5.99942136359619,11,12,NA
+"prompt_zh_en","Chinese prompt lower than English prompt","lower",5,8,"pre_f32",13,-5.02989591346011,-5.60697308937132,-6.04714755187854,-4.01938196015486,8,12,NA
+"prompt_zh_ru","Chinese prompt lower than Russian prompt","lower",5.2,9,"pre_f32",13,-5.24069183035687,-5.20656244483266,-6.1893799107967,-4.28300754731143,9,13,NA
+"P1_P3","Country-capital (P1) lower than definitional (P3)","lower",8.9,NA,"pre_f32",13,-8.92546620861122,-10.0975150447136,-10.1005869811523,-7.7586726142118,12,13,NA
+"P1_P4","Country-capital (P1) lower than category-clue (P4)","lower",8.7,NA,"pre_f32",13,-8.65670679032587,-6.19079121103231,-9.7706690033019,-7.53308442955006,12,12,NA

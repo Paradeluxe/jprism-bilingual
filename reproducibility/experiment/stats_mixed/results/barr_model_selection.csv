@@ -1,0 +1,118 @@
+"tag","dv","final_random","steps","converged","singular","corr_max","rank_ok","fit_failed"
+"gemma4-e2b","share_en","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-e2b","share_zh","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-e2b","share_ru","(1 + prompt_lang | item)",2,TRUE,FALSE,0.699,TRUE,FALSE
+"gemma4-e2b","share_other","(1 + prompt_lang | item)",2,TRUE,FALSE,0.436,TRUE,FALSE
+"gemma4-e2b","share_non","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-e2b","blackout_pool","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-e4b","share_en","(1 + prompt_lang | item)",2,TRUE,FALSE,0.397,TRUE,FALSE
+"gemma4-e4b","share_zh","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-e4b","share_ru","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-e4b","share_other","(1 + prompt_lang | item)",2,TRUE,FALSE,0.527,TRUE,FALSE
+"gemma4-e4b","share_non","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-e4b","blackout_pool","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-12b","share_en","(1 + prompt_lang | item)",2,TRUE,FALSE,0.666,TRUE,FALSE
+"gemma4-12b","share_zh","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-12b","share_ru","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-12b","share_other","(1 + prompt_lang | item)",2,TRUE,FALSE,0.738,TRUE,FALSE
+"gemma4-12b","share_non","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-12b","blackout_pool","(1 + prompt_lang | item)",2,TRUE,FALSE,0.873,TRUE,FALSE
+"qwen3-0.6b","share_en","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3-0.6b","share_zh","(1 + prompt_lang | item)",2,TRUE,FALSE,0.887,TRUE,FALSE
+"qwen3-0.6b","share_ru","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3-0.6b","share_other","(1 + prompt_lang | item)",2,TRUE,FALSE,0.718,TRUE,FALSE
+"qwen3-0.6b","share_non","(1 + prompt_lang | item)",2,TRUE,FALSE,0.674,TRUE,FALSE
+"qwen3-0.6b","blackout_pool","(1 + prompt_lang | item)",2,TRUE,FALSE,0.62,TRUE,FALSE
+"qwen3-4b","share_en","(1 + prompt_lang | item)",2,TRUE,FALSE,0.806,TRUE,FALSE
+"qwen3-4b","share_zh","(1 + prompt_lang | item)",2,TRUE,FALSE,0.756,TRUE,FALSE
+"qwen3-4b","share_ru","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3-4b","share_other","(1 + prompt_lang | item)",2,TRUE,FALSE,0.61,TRUE,FALSE
+"qwen3-4b","share_non","(1 + prompt_lang | item)",2,TRUE,FALSE,0.647,TRUE,FALSE
+"qwen3-4b","blackout_pool","(1 + prompt_lang | item)",2,TRUE,FALSE,0.728,TRUE,FALSE
+"qwen3-8b","share_en","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3-8b","share_zh","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3-8b","share_ru","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3-8b","share_other","(1 + prompt_lang | item)",2,TRUE,FALSE,0.327,TRUE,FALSE
+"qwen3-8b","share_non","(1 + prompt_lang | item)",2,TRUE,FALSE,0.565,TRUE,FALSE
+"qwen3-8b","blackout_pool","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3-14b","share_en","(1 + prompt_lang | item)",2,TRUE,FALSE,0.644,TRUE,FALSE
+"qwen3-14b","share_zh","(1 + prompt_lang | item)",2,TRUE,FALSE,0.797,TRUE,FALSE
+"qwen3-14b","share_ru","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3-14b","share_other","(1 + prompt_lang | item)",2,TRUE,FALSE,0.612,TRUE,FALSE
+"qwen3-14b","share_non","(1 + prompt_lang + lens_lang | item)",1,TRUE,FALSE,0.889,TRUE,FALSE
+"qwen3-14b","blackout_pool","(1 + prompt_lang | item)",2,TRUE,FALSE,0.776,TRUE,FALSE
+"qwen3.5-0.8b","share_en","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.5-0.8b","share_zh","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.5-0.8b","share_ru","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.5-0.8b","share_other","(1 + prompt_lang | item)",2,TRUE,FALSE,0.31,TRUE,FALSE
+"qwen3.5-0.8b","share_non","(1 + prompt_lang | item)",2,TRUE,FALSE,0.63,TRUE,FALSE
+"qwen3.5-0.8b","blackout_pool","(1 + prompt_lang | item)",2,TRUE,FALSE,0.756,TRUE,FALSE
+"qwen3.5-2b","share_en","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.5-2b","share_zh","(1 + prompt_lang | item)",2,TRUE,FALSE,0.664,TRUE,FALSE
+"qwen3.5-2b","share_ru","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.5-2b","share_other","(1 + prompt_lang | item)",2,TRUE,FALSE,0.428,TRUE,FALSE
+"qwen3.5-2b","share_non","(1 + prompt_lang | item)",2,TRUE,FALSE,0.45,TRUE,FALSE
+"qwen3.5-2b","blackout_pool","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.5-9b","share_en","(1 + prompt_lang | item)",2,TRUE,FALSE,0.594,TRUE,FALSE
+"qwen3.5-9b","share_zh","(1 + prompt_lang | item)",2,TRUE,FALSE,0.729,TRUE,FALSE
+"qwen3.5-9b","share_ru","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.5-9b","share_other","(1 + prompt_lang + lens_lang | item)",1,TRUE,FALSE,0.573,TRUE,FALSE
+"qwen3.5-9b","share_non","(1 + prompt_lang + lens_lang | item)",1,TRUE,FALSE,0.744,TRUE,FALSE
+"qwen3.5-9b","blackout_pool","(1 + prompt_lang | item)",2,TRUE,FALSE,0.63,TRUE,FALSE
+"qwen3.6-27b","share_en","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.6-27b","share_zh","(1 + prompt_lang | item)",2,TRUE,FALSE,0.761,TRUE,FALSE
+"qwen3.6-27b","share_ru","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.6-27b","share_other","(1 + prompt_lang + lens_lang | item)",1,TRUE,FALSE,0.792,TRUE,FALSE
+"qwen3.6-27b","share_non","(1 + prompt_lang | item)",2,TRUE,FALSE,0.499,TRUE,FALSE
+"qwen3.6-27b","blackout_pool","(1 + prompt_lang + lens_lang | item)",1,TRUE,FALSE,0.743,TRUE,FALSE
+"qwen3.8-27b","share_en","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.8-27b","share_zh","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.8-27b","share_ru","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.8-27b","share_other","(1 + prompt_lang + lens_lang | item)",1,TRUE,FALSE,0.605,TRUE,FALSE
+"qwen3.8-27b","share_non","(1 + prompt_lang | item)",2,TRUE,FALSE,0.581,TRUE,FALSE
+"qwen3.8-27b","blackout_pool","(1 + prompt_lang | item)",2,TRUE,FALSE,0.531,TRUE,FALSE
+"arete-27b","share_en","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"arete-27b","share_zh","(1 + prompt_lang | item)",2,TRUE,FALSE,0.236,TRUE,FALSE
+"arete-27b","share_ru","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"arete-27b","share_other","(1 + prompt_lang | item)",2,TRUE,FALSE,0.597,TRUE,FALSE
+"arete-27b","share_non","(1 + prompt_lang | item)",2,TRUE,FALSE,0.588,TRUE,FALSE
+"arete-27b","blackout_pool","(1 + prompt_lang | item)",2,TRUE,FALSE,0.567,TRUE,FALSE
+"gemma4-e2b","blackout_excl","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-e2b","blackout_alive","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-e4b","blackout_excl","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-e4b","blackout_alive","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-12b","blackout_excl","(1 | item)",3,TRUE,TRUE,0,TRUE,TRUE
+"gemma4-12b","blackout_alive","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3-0.6b","blackout_excl","(1 | item)",3,TRUE,TRUE,0,TRUE,TRUE
+"qwen3-0.6b","blackout_alive","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3-4b","blackout_excl","(1 | item)",3,TRUE,TRUE,0,TRUE,TRUE
+"qwen3-4b","blackout_alive","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3-8b","blackout_excl","(1 | item)",3,TRUE,TRUE,0,TRUE,TRUE
+"qwen3-8b","blackout_alive","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3-14b","blackout_excl","(1 | item)",3,TRUE,TRUE,0,TRUE,TRUE
+"qwen3-14b","blackout_alive","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.5-0.8b","blackout_excl","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.5-0.8b","blackout_alive","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.5-2b","blackout_excl","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.5-2b","blackout_alive","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.5-9b","blackout_excl","(1 | item)",3,TRUE,TRUE,0,TRUE,TRUE
+"qwen3.5-9b","blackout_alive","(1 | item)",3,TRUE,TRUE,0,TRUE,TRUE
+"qwen3.6-27b","blackout_excl","(1 | item)",3,TRUE,TRUE,0,TRUE,TRUE
+"qwen3.6-27b","blackout_alive","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3.8-27b","blackout_excl","(1 | item)",3,TRUE,TRUE,0,TRUE,TRUE
+"qwen3.8-27b","blackout_alive","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"arete-27b","blackout_excl","(1 | item)",3,TRUE,TRUE,0,TRUE,TRUE
+"arete-27b","blackout_alive","(1 | item)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-e2b","overlap","(1 | probe)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-e4b","overlap","(1 | probe)",3,TRUE,FALSE,0,TRUE,FALSE
+"gemma4-12b","overlap","(1 | probe)",3,TRUE,FALSE,0,TRUE,FALSE
+"qwen3-0.6b","overlap","(1 + prompt | probe)",2,TRUE,FALSE,0.64,TRUE,FALSE
+"qwen3-4b","overlap","(1 + prompt | probe)",2,TRUE,FALSE,0.638,TRUE,FALSE
+"qwen3-8b","overlap","(1 + prompt | probe)",2,TRUE,FALSE,0.522,TRUE,FALSE
+"qwen3-14b","overlap","(1 + sem_type + prompt | probe)",1,TRUE,FALSE,0.795,TRUE,FALSE
+"qwen3.5-0.8b","overlap","(1 + prompt | probe)",2,TRUE,FALSE,0.51,TRUE,FALSE
+"qwen3.5-2b","overlap","(1 + prompt | probe)",2,TRUE,FALSE,0.308,TRUE,FALSE
+"qwen3.5-9b","overlap","(1 + sem_type + prompt | probe)",1,TRUE,FALSE,0.844,TRUE,FALSE
+"qwen3.6-27b","overlap","(1 + prompt | probe)",2,TRUE,FALSE,0.452,TRUE,FALSE
+"qwen3.8-27b","overlap","(1 + prompt | probe)",2,TRUE,FALSE,0.521,TRUE,FALSE
+"arete-27b","overlap","(1 + prompt | probe)",2,TRUE,FALSE,0.524,TRUE,FALSE
