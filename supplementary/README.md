@@ -12,7 +12,6 @@ Tidy result files behind the manuscript. Everything lives under `supplementary/`
 | "the omnibus terms" | `tables/omnibus-terms.csv` |
 | "the post-training comparison" | `tables/post-training-lens-balanced.csv`, `tables/post-training-by-lens.csv` |
 | "answer recovery" | `tables/recovery.csv` |
-| "Figures A1 through A63" | `figures/` (gallery in `figures/FIGURES.md`) |
 
 ## Models
 
@@ -31,9 +30,10 @@ only. Their event counts and lens shares appear in Supplementary Table S3, but t
 from `contrast-tables.csv`, `cell-means.csv`, and `omnibus-terms.csv` and are not used for inference.
 
 The six CSV tables were regenerated for the 2026-12-05 supplementary sync from the current
-float32 analysis outputs. The Word tables in `manuscript/Supplementary_Tables_S1-S3.docx` use
-`experiment/stats_ilr_b/results_f32_20261204`, `experiment/stats_overlap_bb_f32_m123/results`,
-`experiment/stats_blackout_bayes_f32`, and `experiment/stats_mixed/data/`.
+float32 analysis outputs. Supplementary Tables S1–S3 in the submission's Supplementary
+Information PDF use `experiment/stats_ilr_b/results_f32_20261204`,
+`experiment/stats_overlap_bb_f32_m123/results`, `experiment/stats_blackout_bayes_f32`, and
+`experiment/stats_mixed/data/`.
 
 ## Files
 
@@ -110,11 +110,6 @@ probe × layer pairs in which the answer family appears among the top decoded ca
 - **Two-way simple effects**: `by = "prompt_lang"`, `"lens_lang"` or `"item_type"` (and the
   overlap analogues), one row per moderator level.
 - **Omnibus tests**: `omnibus-terms.csv`.
-
-## Figures
-
-`figures/` holds the 63 appendix figures (A1–A63) as PNG, with the gallery and captions in
-`figures/FIGURES.md`.
 
 ## License
 

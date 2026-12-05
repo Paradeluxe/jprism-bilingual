@@ -1,4 +1,4 @@
-## Thinks Like a Bilingual: Language Models Have Their Preferred Languages in the Global Workspace
+## Thinking Like a Bilingual: Language Models Have Preferred Languages in Their Latent Representations
 
 Project J-Prism fits Jacobian lenses on English, Chinese and Russian materials, measures what each lens reads, and compares the three readings. A J-lens is the Jacobian of the final-layer output with respect to an intermediate layer, averaged over a fitting corpus of 1,000 sequences of 128 tokens. The paper covers thirteen checkpoints from five model families, 0.6B to 27B parameters: three lenses per checkpoint, 39 lenses, and 900 prompts run through every lens.
 
@@ -30,7 +30,7 @@ With the same prompt, model and layer held fixed, thirteen Qwen and Gemma checkp
 
 **Figure 4. Composition of single-blackout and single-survivor events by prompt language. (a) Proportion of single-blackout events whose single dark lens was the English (blue), Chinese (orange) or Russian (green) lens, for each model, separately for English, Chinese and Russian prompts. (b) Proportion of single-survivor events by the lens that remained readable. Bars are stacked event counts, so bar length gives the number of events (also printed to the right of each bar) and each segment gives that lens's proportion of them. Slices below 40 events are drawn at a minimum visible width so that the smallest segments stay visible. Models are grouped by family. Events are defined on the 300 probes at the last prompt position and pooled over probes and measured layers within each prompt language: single blackout counts layers on which exactly one lens is dark and the other two read; single survivor counts layers on which exactly one lens reads and the other two are dark. The dark/read criterion is the pool-blackout criterion of Section 2.4 (top-10 candidates all non-language and non-language proportion of the top-100 at least 50%).**
 
-Per-layer supplementary figures are collected in [supplementary/figures/FIGURES.md](supplementary/figures/FIGURES.md). Tidy supplementary tables (contrasts, cell means, omnibus terms, post-training comparison) are in [supplementary/](supplementary/README.md), with the file inventory in [supplementary/MANIFEST.md](supplementary/MANIFEST.md).
+Tidy supplementary tables (contrasts, cell means, omnibus terms, recovery, post-training comparison) are in [`supplementary/`](supplementary/README.md), with the file inventory in [`supplementary/MANIFEST.md`](supplementary/MANIFEST.md).
 
 ## Method
 ### Model list
